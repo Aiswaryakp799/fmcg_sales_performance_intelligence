@@ -1,0 +1,25 @@
+Sales_Rep,City,Total_Revenue,Total_Transactions,Avg_Margin_Pct,Rank_In_City
+Ruchi Shah,Ahmedabad,1608152.69,4170,19.29,1
+Nilesh Modi,Ahmedabad,1589298.11,4085,19.06,2
+Hardik Patel,Ahmedabad,1504234.07,3937,19.14,3
+Arjun Nair,Bengaluru,1572038.07,4082,19.24,1
+Kiran Raj,Bengaluru,1543019.58,4049,19.36,2
+Swetha Gowda,Bengaluru,1542220.78,4049,19.22,3
+Rajan Pillai,Chennai,1590954.96,4076,19.54,1
+Meena Iyer,Chennai,1582874.63,4107,19.19,2
+Vijay Natarajan,Chennai,1574591.7,4037,19.32,3
+Rohit Gupta,Delhi,1626403.02,4197,19.24,1
+Vikram Mehta,Delhi,1606969.85,4160,19.33,2
+Neha Joshi,Delhi,1584634.6,4046,19.25,3
+Suresh Kumar,Hyderabad,1638915.56,4146,19.21,1
+Kavya Reddy,Hyderabad,1604776.51,4063,19.08,2
+Deepa Rao,Hyderabad,1547043.16,3987,19.32,3
+Rahul Sharma,Kolkata,1627073.92,4123,19.16,1
+Priya Singh,Kolkata,1618198.12,4149,19.37,2
+Amit Das,Kolkata,1582937.75,4147,19.16,3
+Sanjay Desai,Mumbai,1668085.33,4238,19.41,1
+Pooja Kulkarni,Mumbai,1554319.27,4040,19.23,2
+Raj Thakur,Mumbai,1521926.0,3978,19.28,3
+Sneha Patil,Pune,1593139.96,4074,19.6,1
+Aditya Joshi,Pune,1569440.07,4081,19.3,2
+Nikhil Deshpande,Pune,1569385.69,3979,19.4,3
